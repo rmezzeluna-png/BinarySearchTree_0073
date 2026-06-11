@@ -138,3 +138,8 @@ int main()
         cout << "3. Perform preorder traveral" << endl;
         cout << "4. Perform postorder traversal" << endl;
         cout << "5. Exit" << endl;
+
+        char ch;
+        cin >> ch;
+
+        cout << endl;
